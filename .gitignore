@@ -1,0 +1,19 @@
+# Тяжёлое/мусор — не коммитим (экономия места и токенов)
+node_modules/
+vendor/
+*.log
+*.sql
+*.sql.gz
+*.zip
+*.tar.gz
+*.dump
+.env
+.env.*
+.DS_Store
+*.cache
+dist/
+build/
+tmp/
+*.mp4
+*.mov
+*.psd
