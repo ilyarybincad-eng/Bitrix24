@@ -15,8 +15,15 @@
 
 Все письма: «Hi there,» (без сломанных плейсхолдеров), click-tracking включён, подпись Ilya Rybin / Account Executive / TEL (647) 930-1755 / ilya.r@xansystems.com.
 
-## Не реализовано (нужно добавлять новых роботов)
-- Touch 4 (день 12, прямое предложение «firm rate за 24ч») и Touch 5 (день 18, «right person?») — для них нужно ДОБАВИТЬ ещё 2 робота «Send email» на стадию Follow up. На Need Review письма нет вовсе.
+## Touch 4 и Touch 5 (добавлены новыми роботами в Follow up)
+
+| Робот | Задержка | Тема | Суть |
+|---|---|---|---|
+| Send email #2 (Follow up) | 5 дн | a firm rate for your lanes? | Прямое предложение: лейн + объём → ставка за 24ч |
+| Send email #3 (Follow up) | 6 дн (после предыдущего) | are you the right person? | Лёгкий пинг: тот ли это контакт |
+
+Отправитель — ilya.r@xansystems.com, текстовая подпись, click-tracking вкл.
+Итог: Follow up = 3 письма подряд (4д → +5д → +6д). На Need Review письма по-прежнему нет (там Create task + Notification).
 
 ## Открытые вопросы
 - В старых шаблонах был плейсхолдер `Hi {{Name}},` / `{Lead Name}` — проверить, не уходил ли он клиентам как буквальный текст.
